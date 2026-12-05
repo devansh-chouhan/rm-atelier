@@ -1,26 +1,116 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-canvas: #f3f0e9;
+  --bg-surface: #ebe6dc;
+  --ink-primary: #252521;
+  --ink-secondary: #51463c;
+  --stone-muted: #d7d0c5;
+  --grey-warm: #a6a198;
+  --brown-deep: #51463c;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-charcoal: var(--ink-primary);
+  --color-stone: var(--stone-muted);
+  --color-warmgrey: var(--grey-warm);
+  --color-deepbrown: var(--brown-deep);
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-plex-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--brown-deep);
+    color: var(--bg-canvas);
+  }
+
+  :focus-visible {
+    outline: 1.5px solid var(--brown-deep);
+    outline-offset: 4px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Editorial typography helpers */
+.font-editorial {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+.font-technical {
+  font-family: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+/* Subtle hairline dividers */
+.hairline-t {
+  border-top: 1px solid var(--stone-muted);
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--stone-muted);
+}
+
+/* Animated link underline */
+.editorial-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0.25);
+  transform-origin: left center;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 0.6;
+}
+
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+/* Clip-path reveal helper state before GSAP hydration */
+.js-clip-reveal {
+  will-change: clip-path, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
