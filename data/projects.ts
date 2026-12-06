@@ -88,7 +88,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: "Area", value: "310 sq m / 3,340 sq ft" },
       { label: "Completion", value: "January 2026" },
       { label: "Scope", value: "Full Design & Build" },
-      { label: "Lead Architect", value: "R. Malvi" },
+      { label: "Lead Architect", value: "RM Atelier" },
     ],
     gallery: [
       {
@@ -209,7 +209,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: "Area", value: "420 sq m / 4,520 sq ft" },
       { label: "Completion", value: "June 2025" },
       { label: "Scope", value: "Full Design & Build (Grade II Listed)" },
-      { label: "Lead Architect", value: "R. Malvi" },
+      { label: "Lead Architect", value: "RM Atelier" },
     ],
     gallery: [
       {
@@ -266,7 +266,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: "Area", value: "220 sq m / 2,368 sq ft" },
       { label: "Completion", value: "November 2024" },
       { label: "Scope", value: "Interior Architecture & Styling" },
-      { label: "Lead Architect", value: "R. Malvi" },
+      { label: "Lead Architect", value: "RM Atelier" },
     ],
     gallery: [
       {

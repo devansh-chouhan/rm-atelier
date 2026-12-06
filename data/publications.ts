@@ -57,7 +57,7 @@ export const BRAND_BOOKS: BrandBookEdition[] = [
       {
         number: "Essay 01",
         title: "In Praise of Unsealed Stone",
-        author: "R. Malvi",
+        author: "RM Atelier",
         readTime: "7 min read",
         excerpt:
           "Why open-pore travertine and brushed limestone ask us to accept water marks, shadow, and living patina.",
@@ -81,7 +81,7 @@ export const BRAND_BOOKS: BrandBookEdition[] = [
       {
         number: "Dialogue 03",
         title: "Light Before Objects: A Conversation in Kyoto",
-        author: "R. Malvi & Kenji Nakamura",
+        author: "RM Atelier & Kenji Nakamura",
         readTime: "9 min read",
         excerpt:
           "Notes from an autumn week studying threshold shadows, cedar joinery, and acoustic stillness.",
@@ -109,7 +109,7 @@ export const BRAND_BOOKS: BrandBookEdition[] = [
       },
     ],
     credits: [
-      { role: "Editorial Direction", name: "R. Malvi" },
+      { role: "Editorial Direction", name: "RM Atelier" },
       { role: "Architectural Photography", name: "Studio Archive & Collaborators" },
       { role: "Typography & Grid", name: "RM Atelier Editorial Press" },
       { role: "Paper Stock", name: "Fedrigoni Materica Limestone 120gsm" },
@@ -143,7 +143,7 @@ export const BRAND_BOOKS: BrandBookEdition[] = [
       {
         number: "Essay 01",
         title: "Adaptive Quiet in Listed Townhouses",
-        author: "R. Malvi",
+        author: "RM Atelier",
         readTime: "6 min read",
         excerpt:
           "Introducing contemporary spatial clarity within Grade II Georgian walls without erasing history.",
@@ -181,7 +181,7 @@ export const BRAND_BOOKS: BrandBookEdition[] = [
       },
     ],
     credits: [
-      { role: "Editorial Direction", name: "R. Malvi" },
+      { role: "Editorial Direction", name: "RM Atelier" },
       { role: "Contributing Essays", name: "Marco Bellini & Studio Team" },
       { role: "Binding", name: "Smyth-sewn Charcoal Bookcloth" },
     ],
@@ -213,7 +213,7 @@ export const BRAND_BOOKS: BrandBookEdition[] = [
       {
         number: "Essay 01",
         title: "Horizontal Daylight on the Øresund",
-        author: "R. Malvi",
+        author: "RM Atelier",
         readTime: "6 min read",
         excerpt:
           "How low-angle Nordic winter sun shaped material reflectance in Nordhavn.",
@@ -246,7 +246,7 @@ export const BRAND_BOOKS: BrandBookEdition[] = [
       },
     ],
     credits: [
-      { role: "Editorial Direction", name: "R. Malvi" },
+      { role: "Editorial Direction", name: "RM Atelier" },
       { role: "Studio Archive", name: "Clerkenwell Library" },
     ],
   },

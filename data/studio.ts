@@ -26,25 +26,25 @@ export const STUDIO_INFO = {
   shortMark: "RM",
   tagline: "Luxury Lifestyle · Interior Architecture",
   heroHeadline: "Bespoke Spaces Crafted for Timeless Living",
-  heroSupporting: "THE INTERIOR DESIGN PRACTICE OF R MALVI",
+  heroSupporting: "INTERIOR ARCHITECTURE & LUXURY LIFESTYLE",
   foundedYear: "2018",
   philosophyExcerpt:
-    "Founded by architect R. Malvi, the practice operates at the quiet threshold between spatial permanence and tactile intimacy—treating every wall, joinery shadow line, and bespoke object as a single continuous architectural thought.",
+    "RM Atelier operates at the quiet threshold between spatial permanence and tactile intimacy—treating every wall, joinery shadow line, and bespoke object as a single continuous architectural thought.",
   story: [
     "RM Atelier began in 2018 inside a converted letterpress room in Clerkenwell, London, after a decade of architectural practice spanning Copenhagen and Zurich. Rather than separating the building envelope from the objects placed within it, the studio was established to treat interior architecture, natural materiality, and bespoke furniture as one unified discipline.",
     "Each commission begins with quiet observation: how northern daylight travels across lime plaster at four in the afternoon, where a hand rests on oiled oak, and how acoustic stillness can alter the rhythm of domestic life. We accept a purposefully limited number of commissions each year so that the studio remains intimately involved from initial feasibility sketches through on-site joinery installation.",
     "Our work rejects seasonal ornamentation in favour of quiet longevity—honouring unsealed travertine, hand-troweled mineral lime, smoked European oak, and patinated bronze that deepen in character over decades of habitation.",
   ],
   designer: {
-    name: "R. Malvi",
-    role: "Founder & Principal Interior Architect",
-    credentials: "M.Arch (KADK Copenhagen) · ARB / RIBA",
+    name: "RM Atelier Studio",
+    role: "Principal Architecture & Design Practice",
+    credentials: "M.Arch · ARB / RIBA",
     portrait: "/images/studio-founder.jpg",
     portraitAlt:
-      "R. Malvi, founder and principal architect of RM Atelier, studying architectural drawings and material swatches in the Clerkenwell studio",
+      "Principal architect at RM Atelier studying architectural drawings and material swatches in the Clerkenwell studio",
     biography: [
-      "Trained in Copenhagen at the Royal Danish Academy before completing architectural commissions in London and Zurich, R. Malvi founded RM Atelier to bridge Nordic tectonic restraint with historic European craft.",
-      "His practice is shaped by an enduring fascination with monastic proportion, vernacular masonry, and twentieth-century cabinetmaking—where structural honesty eliminates the need for decorative excess.",
+      "Rooted in architectural training across Copenhagen, London, and Zurich, RM Atelier bridges Nordic tectonic restraint with historic European craft.",
+      "The practice is shaped by an enduring fascination with monastic proportion, vernacular masonry, and twentieth-century cabinetmaking—where structural honesty eliminates the need for decorative excess.",
     ],
     quote:
       "We believe in the art of thoughtful curation, weaving heritage and modern comfort into the places you call home.",
@@ -164,7 +164,7 @@ export const STUDIO_INFO = {
     {
       id: "process-founder",
       src: "/images/studio-founder.jpg",
-      alt: "Principal architect R. Malvi studying architectural floor plans and finish swatches in the studio",
+      alt: "Principal architect at RM Atelier studying architectural floor plans and finish swatches in the studio",
       caption: "Morning review in the Clerkenwell studio library",
       category: "Studio Workspace",
       aspect: "portrait",

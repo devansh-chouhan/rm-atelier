@@ -4,7 +4,6 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { Container } from "@/components/ui/Container";
 import { ElephantWatermark } from "@/components/ui/ElephantWatermark";
-import { RMalviSignature } from "@/components/ui/RMalviSignature";
 import {
   useGSAPContext,
   prefersReducedMotion,
@@ -82,10 +81,6 @@ export function PhilosophyQuoteBand() {
             comfort into the
             <br className="hidden sm:inline" /> places you call home.
           </blockquote>
-
-          <div className="flex justify-center pt-1 text-[#51463C]">
-            <RMalviSignature className="h-12 w-40 sm:h-14 sm:w-44" />
-          </div>
         </div>
       </Container>
     </section>

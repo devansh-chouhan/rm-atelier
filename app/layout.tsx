@@ -9,6 +9,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { PageTransition } from "@/components/animations/PageTransition";
 import { CustomCursor } from "@/components/animations/CustomCursor";
+import { InitialLoader } from "@/components/animations/InitialLoader";
 import { SITE_URL, STUDIO_BRAND_NAME } from "@/lib/seo";
 import { STUDIO_INFO } from "@/data/studio";
 
@@ -110,6 +111,7 @@ export default function RootLayout({
           }}
         />
 
+        <InitialLoader />
         <CustomCursor />
         <Navbar />
         <PageTransition>

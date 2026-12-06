@@ -13,7 +13,7 @@ import { STUDIO_INFO } from "@/data/studio";
 export const metadata: Metadata = buildMetadata({
   title: `${STUDIO_INFO.name} — Luxury Lifestyle & Interior Architecture`,
   description:
-    "The interior design practice of R. Malvi — bespoke spaces, architectural curation, and custom furniture crafted for timeless living.",
+    "RM Atelier — bespoke spaces, architectural curation, and custom furniture crafted for timeless living.",
   path: "/",
   image: "/images/hero-living.jpg",
 });
