@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import gsap from "gsap";
 import { Menu } from "lucide-react";
@@ -94,18 +95,28 @@ export function Navbar() {
             })}
           </nav>
 
-          {/* Centered Brand Wordmark */}
+          {/* Centered Brand Lockup: Elephant Emblem Left + Letter Wordmark Right */}
           <Link
             href="/"
-            aria-label="RM Atelier — Home"
-            className="flex flex-col items-start justify-center focus-visible:outline-2 lg:items-center"
+            aria-label="RM Atelier — Luxury Lifestyle Home"
+            className="flex items-center gap-2.5 justify-self-start focus-visible:outline-2 sm:gap-3.5 lg:justify-self-center"
           >
-            <span className="font-editorial text-xl font-normal tracking-[0.18em] text-[#252521] uppercase sm:text-[1.45rem]">
-              RM Atelier
-            </span>
-            <span className=" font-bold font-sans text-[8.5px] uppercase tracking-[0.32em] text-[#A6A198] sm:text-[9px]">
-              Luxury Lifestyle
-            </span>
+            <Image
+              src="/images/logo-elephant.png"
+              alt="RM Atelier elephant emblem"
+              width={216}
+              height={261}
+              preload
+              className="h-8 w-auto object-contain sm:h-9"
+            />
+            <Image
+              src="/images/logo-wordmark.png"
+              alt="RM Atelier — Luxury Lifestyle"
+              width={875}
+              height={208}
+              preload
+              className="h-7 w-auto object-contain sm:h-8"
+            />
           </Link>
 
           {/* Right Navigation (Desktop) + Mobile Toggle */}
